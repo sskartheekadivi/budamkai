@@ -1,0 +1,28 @@
+{
+  "name": "Budamkai",
+  "comment": "Cool dark pastel theme. https://github.com/sskartheekadivi/budamkai",
+  "use-system-accent": false,
+
+  "background": "#090A0C",
+  "foreground": "#949CBB",
+  "cursor": "#698DDA",
+
+  "colors": [
+    "#090A0C",
+    "#F7768E",
+    "#86B558",
+    "#E0AF68",
+    "#698DDA",
+    "#A381E3",
+    "#1EACC7",
+    "#949CBB",
+    "#4A5171",
+    "#FFA3B5",
+    "#A3CF78",
+    "#EFC98A",
+    "#89ADEE",
+    "#BDA3F0",
+    "#3FCDE6",
+    "#C9D1F0"
+  ]
+}
