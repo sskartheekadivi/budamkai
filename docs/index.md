@@ -77,4 +77,10 @@ opinionated enough to have a personality, calm enough to live with for hours.
 
 ---
 
+## Installation
+
+- [Neovim](installation/neovim.md)
+
+---
+
 [github.com/sskartheekadivi/budamkai](https://github.com/sskartheekadivi/budamkai)

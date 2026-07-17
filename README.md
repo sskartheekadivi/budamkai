@@ -12,6 +12,7 @@ Carefully chosen. Stubbornly unchanged.
 
 - [About](#about)
 - [Palette](#palette)
+- [Supported Tools](#supported-tools)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -48,6 +49,20 @@ Each tool ships as a standalone, independently installable theme. Install what y
 | 5 | Magenta | `#A381E3` | `#BDA3F0` |
 | 6 | Cyan | `#1EACC7` | `#3FCDE6` |
 | 7 | White | `#949CBB` | `#C9D1F0` |
+
+## Supported Tools
+
+Pick what you need. Clone once, install from there.
+
+```sh
+git clone https://github.com/sskartheekadivi/budamkai.git
+```
+
+Full docs at [sskartheekadivi.com/budamkai](https://sskartheekadivi.com/budamkai).
+
+| Tool | Source | Package Manager |
+|------|--------|-----------------|
+| [Neovim](docs/installation/neovim.md) | `themes/neovim/` | lazy.nvim |
 
 ## Contributing
 
