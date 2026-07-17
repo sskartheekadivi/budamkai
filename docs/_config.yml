@@ -1,0 +1,17 @@
+title: budamkai
+description: A dark pastel color scheme for terminals and code editors.
+theme: minima
+url: "https://sskartheekadivi.com"
+baseurl: "/budamkai"
+
+markdown: kramdown
+highlighter: rouge
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+exclude:
+  - "*.gemspec"
+  - Gemfile
+  - Gemfile.lock
