@@ -66,6 +66,7 @@ Full docs at [sskartheekadivi.com/budamkai](https://sskartheekadivi.com/budamkai
 | [Tmux](docs/installation/tmux.md) | `themes/tmux/` | TPM |
 | [Oh My Zsh](docs/installation/zsh.md) | `themes/zsh/` | manual |
 | [Ptyxis](docs/installation/ptyxis.md) | `themes/ptyxis/` | manual |
+| [GNOME Terminal](docs/installation/gnome-terminal.md) | `themes/gnome-terminal/` | script |
 
 ## Contributing
 

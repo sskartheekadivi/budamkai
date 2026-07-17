@@ -83,6 +83,7 @@ opinionated enough to have a personality, calm enough to live with for hours.
 - [Tmux](installation/tmux.md)
 - [Oh My Zsh](installation/zsh.md)
 - [Ptyxis](installation/ptyxis.md)
+- [GNOME Terminal](installation/gnome-terminal.md)
 
 ---
 
