@@ -63,6 +63,7 @@ Full docs at [sskartheekadivi.com/budamkai](https://sskartheekadivi.com/budamkai
 | Tool | Source | Package Manager |
 |------|--------|-----------------|
 | [Neovim](docs/installation/neovim.md) | `themes/neovim/` | lazy.nvim |
+| [Tmux](docs/installation/tmux.md) | `themes/tmux/` | TPM |
 
 ## Contributing
 

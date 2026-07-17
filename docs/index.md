@@ -80,6 +80,7 @@ opinionated enough to have a personality, calm enough to live with for hours.
 ## Installation
 
 - [Neovim](installation/neovim.md)
+- [Tmux](installation/tmux.md)
 
 ---
 
