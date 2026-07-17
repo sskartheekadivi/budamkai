@@ -64,6 +64,7 @@ Full docs at [sskartheekadivi.com/budamkai](https://sskartheekadivi.com/budamkai
 |------|--------|-----------------|
 | [Neovim](docs/installation/neovim.md) | `themes/neovim/` | lazy.nvim |
 | [Tmux](docs/installation/tmux.md) | `themes/tmux/` | TPM |
+| [Oh My Zsh](docs/installation/zsh.md) | `themes/zsh/` | manual |
 
 ## Contributing
 

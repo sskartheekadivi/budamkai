@@ -81,6 +81,7 @@ opinionated enough to have a personality, calm enough to live with for hours.
 
 - [Neovim](installation/neovim.md)
 - [Tmux](installation/tmux.md)
+- [Oh My Zsh](installation/zsh.md)
 
 ---
 
